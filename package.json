@@ -1,0 +1,46 @@
+{
+  "name": "browser-automation-agent",
+  "version": "1.0.0",
+  "description": "Node.js Browser Automation Agent for login/logout testing",
+  "main": "dist/automation-agent.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/automation-agent.js",
+    "dev": "ts-node src/automation-agent.ts",
+    "install:browsers": "playwright install",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write src/**/*.ts",
+    "type-check": "tsc --noEmit",
+    "serve": "npx http-server public -p 3000 -o",
+    "demo": "node test-demo.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "dotenv": "^17.2.1",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "http-server": "^14.1.1",
+    "prettier": "^3.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "automation",
+    "playwright",
+    "testing",
+    "browser",
+    "login",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

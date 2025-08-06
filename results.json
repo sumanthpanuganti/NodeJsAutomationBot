@@ -1,0 +1,284 @@
+{
+  "summary": {
+    "totalTests": 5,
+    "passedTests": 3,
+    "failedTests": 2,
+    "totalAttempts": 5,
+    "successfulAttempts": 3,
+    "failedAttempts": 2,
+    "totalDuration": 54272,
+    "timestamp": "2025-08-06T11:06:03.171Z"
+  },
+  "results": [
+    {
+      "username": "testuser1@example.com",
+      "description": "Valid User 1",
+      "attempt": 1,
+      "success": true,
+      "error": null,
+      "duration": 10953,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        },
+        {
+          "name": "Validate login",
+          "success": true
+        },
+        {
+          "name": "Logout",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "invalid@example.com",
+      "description": "Invalid User (should fail)",
+      "attempt": 2,
+      "success": false,
+      "error": "Login failed - Invalid username or password",
+      "duration": 4200,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "testuser2@example.com",
+      "description": "Valid User 2",
+      "attempt": 1,
+      "success": true,
+      "error": null,
+      "duration": 10414,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        },
+        {
+          "name": "Validate login",
+          "success": true
+        },
+        {
+          "name": "Logout",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "wrong@test.com",
+      "description": "Another Invalid User (should fail)",
+      "attempt": 2,
+      "success": false,
+      "error": "Login failed - Invalid username or password",
+      "duration": 4195,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "admin@example.com",
+      "description": "Valid Admin User ",
+      "attempt": 1,
+      "success": true,
+      "error": null,
+      "duration": 10410,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        },
+        {
+          "name": "Validate login",
+          "success": true
+        },
+        {
+          "name": "Logout",
+          "success": true
+        }
+      ]
+    }
+  ],
+  "allAttempts": [
+    {
+      "username": "testuser1@example.com",
+      "description": "Valid User 1",
+      "attempt": 1,
+      "success": true,
+      "error": null,
+      "duration": 10953,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        },
+        {
+          "name": "Validate login",
+          "success": true
+        },
+        {
+          "name": "Logout",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "invalid@example.com",
+      "description": "Invalid User (should fail)",
+      "attempt": 2,
+      "success": false,
+      "error": "Login failed - Invalid username or password",
+      "duration": 4200,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "testuser2@example.com",
+      "description": "Valid User 2",
+      "attempt": 1,
+      "success": true,
+      "error": null,
+      "duration": 10414,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        },
+        {
+          "name": "Validate login",
+          "success": true
+        },
+        {
+          "name": "Logout",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "wrong@test.com",
+      "description": "Another Invalid User (should fail)",
+      "attempt": 2,
+      "success": false,
+      "error": "Login failed - Invalid username or password",
+      "duration": 4195,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        }
+      ]
+    },
+    {
+      "username": "admin@example.com",
+      "description": "Valid Admin User ",
+      "attempt": 1,
+      "success": true,
+      "error": null,
+      "duration": 10410,
+      "steps": [
+        {
+          "name": "Navigate to URL",
+          "success": true
+        },
+        {
+          "name": "Enter credentials",
+          "success": true
+        },
+        {
+          "name": "Submit login",
+          "success": true
+        },
+        {
+          "name": "Validate login",
+          "success": true
+        },
+        {
+          "name": "Logout",
+          "success": true
+        }
+      ]
+    }
+  ]
+}
